@@ -1,0 +1,15 @@
+# Credenciales GCP - NUNCA subir
+key.json
+*.json.key
+service_account*.json
+
+# Artefactos de DBT
+parcial2_dbt/target/
+parcial2_dbt/dbt_packages/
+parcial2_dbt/logs/
+logs/
+
+# Entornos Python
+.env
+venv/
+__pycache__/

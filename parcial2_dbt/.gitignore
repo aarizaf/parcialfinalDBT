@@ -1,0 +1,39 @@
+
+# dbt
+target/
+dbt_packages/
+logs/
+*.log
+
+# Credenciales - MUY IMPORTANTE: NO SUBIR
+key.json
+*.json
+!dbt_project.yml
+!package-lock.json
+
+# Python - Entorno virtual
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs y editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos temporales
+*.tmp
+.cache/

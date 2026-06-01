@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_data
+    database: parcial2-dbt  # Tu Project ID
+    schema: raw_data        # Dataset donde subiste los CSV
+    tables:
+      - name: raw_customers
+      - name: raw_orders

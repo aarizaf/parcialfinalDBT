@@ -1,0 +1,16 @@
+order_id,customer_id,amount,currency,order_status,order_year
+101,1,150000,COP,paid,2026
+102,2,200,USD,paid,2026
+103,3,80000,COP,pending,2025
+104,4,350,USD,paid,2026
+105,5,0,COP,cancelled,2026
+106,1,250000,COP,paid,2026
+107,6,180,USD,refunded,2025
+108,7,120000,COP,paid,2026
+109,8,450,USD,pending,2026
+110,2,320,USD,paid,2026
+111,4,0,USD,cancelled,2026
+112,9,95000,COP,paid,2024
+113,10,275,USD,paid,2026
+114,5,160000,COP,pending,2026
+115,3,410,USD,paid,2025

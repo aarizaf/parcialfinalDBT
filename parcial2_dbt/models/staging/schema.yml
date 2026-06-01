@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Clientes limpios con macro y filtrados por año"
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_name
+        tests:
+          - not_null
+      - name: country_code
+        tests:
+          - accepted_values:
+              values: ['CO', 'US']
+
+  - name: stg_orders
+    description: "Órdenes con conversión de moneda a USD"
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+      - name: order_status
+        tests:
+          - accepted_values:
+              values: ['paid', 'pending', 'cancelled', 'refunded']
